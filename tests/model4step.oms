@@ -1,0 +1,11 @@
+//Declare variables
+val {variable} = Val[{type}]
+
+//Define task
+val model4step = PythonTask(
+    workDirectory / "test" / "openmole_m4s.py"
+    libraries = Seq({"lib1","lib2",...""})
+) set (
+    inputs  += {variable} mapped "{python_variable}"
+    outputs += {variable} mapped "{python_variable}"
+)

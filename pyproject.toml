@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "model4step"
+version = "0.1.0"
+description = "Projet Python : model4step"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+model4step = "model4step.__main__:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[project.optional-dependencies]
+dev = ["pytest","ruff"]
+jup = ["jupyter","ipykernel"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py312"
+
+[tool.ruff.lint]
+select = [
+"E",   # Erreurs de style pycodestyle
+"F",   # Erreurs Pyflakes
+"I",   # Organisation des imports
+"UP",  # Modernisation du code Python
+]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"

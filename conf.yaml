@@ -1,0 +1,22 @@
+global:
+  seed: 42   # Graine pour la reproductibilité des résultats
+1_generation:
+  p_dep: 0.5 # Probabilité de déplacement d'un agent
+2_distribution:
+  categories_values: null # Dictionnaire des catégories et de leurs valeurs associées
+# categories_values = {
+#     "Culture et loisirs": 0,
+#     "Science et enseignement": 0,
+#     "Industriel et commercial": 0,
+#     "Sport": 0,
+#     "Administratif ou militaire": 0,
+#     "Religieux": 0,
+#     "Gestion des eaux": 0,
+#     "Santé": 0
+# }
+  k_distance: 1 # Coefficient pour le calcul des poids en fonction de la distance
+  k_importance: 1 # Coefficient pour le calcul des poids en fonction de l'importance
+  NLook: 100 # Nombre de candidats les plus proches à considérer pour chaque offre
+3_choix_modal:
+  seuil: 1000 # Distance en mètres ou le choix modal est de 0.5
+  pente: 1 # Pente pour le choix modal (influence la rapidité du changement de probabilité avec la distance)

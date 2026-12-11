@@ -1,0 +1,36 @@
+# Environnement virtuel
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Variables d'environnement
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Fichiers temporaires
+*.log
+.DS_Store
+
+# Fichier de tests
+launch_test.sh
+.pytest_cache/
+.ruff_cache/
+
+#Clés
+*.key
+
+# Fichiers lourds
+data/raw/*
+data/processed/*
+outputs/*
