@@ -35,6 +35,19 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
+Avant de lancer le modèle, il est nécéssaire d'initialiser les dossiers de données.
+
+```bash
+chmod u+x builder.sh
+bash builder.sh
+```
+
+Pour installer les données INSEE nécéssaire à l'initialisation de données avec le script `_init_data.py` il faut lancer la commande
+
+```bash
+bash builder.sh --insee
+```
+
 ## Exécution
 
 Pour lancer le modèle différent moyens sont proposés.
